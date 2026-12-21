@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMARTMATE AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <aside class="sidebar">
+            <h2>🤖 SMARTMATE</h2>
+            <p class="sidebar-subtitle">Your AI Workspace</p>
+
+            <div class="sidebar-section">
+
+<div class="chat-search">
+    <input
+        type="text"
+        id="chat-search"
+        placeholder="🔍 Search chats..."
+    >
+</div>
+
+<button id="new-chat-btn" class="new-chat-btn">
+    ➕ New Chat
+</button>
+
+    <div class="history-heading">
+    <p class="history-title">CHAT HISTORY</p>
+
+    <button id="clear-history-btn" title="Clear all history">
+        🗑️
+    </button>
+</div>
+
+<div id="chat-history">
+</div>
+
+</div>
+
+            <div class="sidebar-bottom">
+                <p>POWERED BY</p>
+                <h3>SMARTMATE AI</h3>
+                <small>Your Personal Assistant</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h2>SMARTMATE AI</h2>
+                    <p>Your intelligent companion</p>
+                </div>
+                <div class="topbar-actions">
+    <button id="theme-btn" title="Change theme">🌙</button>
+<button id="download-chat-btn" title="Download Chat">⬇️</button>
+<span class="status">● Online</span>
+</div>
+</header>
+
+            
+<section id="chat-box">
+    <div class="welcome">
+        <div class="welcome-icon">✦</div>
+
+        <h1>Hello! I'm SmartMate.</h1>
+        <p>How can I help you today?</p>
+
+        <div class="suggestion-cards">
+
+            <button class="suggestion-card"
+                data-prompt="Teach me Python programming with examples.">
+                <span>🐍</span>
+                <strong>Python Programming</strong>
+                <small>Learn Python step by step</small>
+            </button>
+
+            <button class="suggestion-card"
+                data-prompt="Help me prepare for a Python Developer interview.">
+                <span>💼</span>
+                <strong>Interview Preparation</strong>
+                <small>Practice interview questions</small>
+            </button>
+
+            <button class="suggestion-card"
+                data-prompt="Help me write a professional email.">
+                <span>✉️</span>
+                <strong>Email Writing</strong>
+                <small>Create professional emails</small>
+            </button>
+
+            <button class="suggestion-card"
+                data-prompt="Explain an interesting topic to me.">
+                <span>💡</span>
+                <strong>General Questions</strong>
+                <small>Explore something new</small>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+            <div class="input-area">
+               <input
+    type="file"
+    id="file-upload"
+    accept=".pdf,.txt"
+    hidden
+>
+<button id="upload-btn" title="Upload PDF or TXT">📎</button>
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Message SmartMate..."
+                >
+                <button id="voice-btn" title="Voice input">🎤</button>
+                <button id="stop-btn" title="Stop generating" style="display:none;">⏹️</button>
+                <button id="send-btn" title="Send message">➤</button>
+            </div>
+
+            <footer>
+                SMARTMATE AI can make mistakes. Check important information.
+            </footer>
+
+        </main>
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>
